@@ -1,3 +1,4 @@
+import base.AlertHandling;
 import base.NavigationForPatentData;
 import org.openqa.selenium.Alert;
 import org.openqa.selenium.By;
@@ -20,6 +21,9 @@ public class AdaptReady {
 
         WebDriver driver = Driver.initiateDriver();
         driver.get("https://patinformed.wipo.int/");
+
+        AlertHandling alert = new AlertHandling();
+        alert.HandleAlert();
         // driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(5));
       //  WebElement load = driver.findElement(By.linkText("My account"));
        try {
@@ -46,5 +50,5 @@ public class AdaptReady {
        driver.close();
        driver.quit();
 
- //   Driver.quitDriver();
+
     }}
