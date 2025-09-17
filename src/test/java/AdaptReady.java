@@ -9,7 +9,6 @@ import org.openqa.selenium.edge.EdgeDriver;
 import base.PatentTable;
 import org.openqa.selenium.support.ui.ExpectedConditions;
 import utils.Driver;
-import org.openqa.selenium.support.ui.ExpectedConditions;
 import org.openqa.selenium.support.ui.WebDriverWait;
 import java.text.ParseException;
 import java.time.Duration;

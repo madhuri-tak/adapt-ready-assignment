@@ -21,9 +21,10 @@ public class NavigationForPatentData {
     public void getData() throws InterruptedException {
         driver.findElement(By.xpath("/html/body/app-root/page-search/div[2]/input")).click();
         System.out.println("Clicked");
-        driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(5));
-        driver.findElement(By.xpath("/html/body/app-root/page-search/div[2]/input")).sendKeys("Zole");
-        Thread.sleep(3000);
+        driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(5));       //implicit wait
+        driver.findElement(By.xpath("/html/body/app-root/page-search/div[2]/input"))
+                .sendKeys("Zole");
+       // Thread.sleep(3000);
         System.out.println("Sent Patent in Search Field");
 
         //     Alert alert = driver.switchTo().alert();
@@ -38,7 +39,7 @@ public class NavigationForPatentData {
 
         } catch (Exception e) {
             System.out.println("No terms and conditions Displayed.");
-        }
+        }           //try catch to check if Terms and Conditions Displayed.
 
         try{
         WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(5));
@@ -54,5 +55,5 @@ public class NavigationForPatentData {
 
     } catch (InterruptedException e) {
             System.out.println("No result Found");
-        }
+        }               //try-catch for the search result displayed or not.
     }}
